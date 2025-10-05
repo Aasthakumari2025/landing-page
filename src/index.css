@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body, html {
+  margin: 0;
+  padding: 0;
+  
+}
+
+/* Make arrows bigger and blue */
+.slick-prev, .slick-next {
+  background-color: #2563eb !important;
+  width: 60px !important;
+  height: 60px !important;
+  border-radius: 50%;
+}
+
+
+/* Position arrows */
+
+
+/* Optional: center the arrow icon */
+.slick-prev::before, .slick-next::before {
+  font-size: 20px;
+  color: white;
+}
+
